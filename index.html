@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Los Gringuitos · Sorteo 2026
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <link href="favicon.ico" rel="icon" type="image/x-icon"/>
+ </head>
+ <body>
+  <main id="setup">
+   <img class="logo" src="logo.png"/>
+   <div class="setup">
+    <small>
+     GRAN SORTEO NAVIDEÑO
+    </small>
+    <h1>
+     Configurar sorteo
+    </h1>
+    <label for="count">
+     Último número entregado
+    </label>
+    <input id="count" inputmode="numeric" max="100000" min="1" step="1" type="number" value="100"/>
+    <small id="range">
+     Participan los números del 1 al 100
+    </small>
+    <button class="gold" id="start">
+     Comenzar sorteo →
+    </button>
+    <button class="ghost" hidden="" id="resume">
+     Continuar sorteo anterior
+    </button>
+    <small id="error" role="alert">
+    </small>
+   </div>
+   <footer>
+    LOS GRINGUITOS · 2026
+   </footer>
+  </main>
+  <main hidden="" id="stage">
+   <nav>
+    <div>
+     <button aria-label="Configuración" class="ghost" id="settings">
+      ⚙
+     </button>
+     <button class="ghost" id="history">
+      Historial
+     </button>
+    </div>
+    <div>
+     <button class="ghost" id="sound">
+      Sonido: sí
+     </button>
+     <button class="ghost" id="full">
+      ⛶ Pantalla completa
+     </button>
+    </div>
+   </nav>
+   <img class="logo" src="logo.png"/>
+   <div class="wheel">
+    <div class="pointer">
+    </div>
+    <canvas height="1000" id="wheel" width="1000">
+    </canvas>
+    <div class="hub">
+     LG
+    </div>
+   </div>
+   <button class="gold" id="spin">
+    GIRAR RULETA
+   </button>
+   <p aria-live="polite" class="muted" id="status">
+   </p>
+   <footer>
+    GRAN SORTEO NAVIDEÑO
+   </footer>
+  </main>
+  <dialog id="winner">
+   <div id="confetti">
+   </div>
+   <img class="logo" src="logo.png"/>
+   <h2>
+    ¡TENEMOS UN GANADOR!
+   </h2>
+   <div id="number">
+   </div>
+   <p>
+    ¡Muchas felicidades!
+   </p>
+   <button class="gold" id="next">
+    Continuar sorteo
+   </button>
+  </dialog>
+  <dialog id="hist">
+   <h2>
+    Historial de ganadores
+   </h2>
+   <div id="historyList">
+   </div>
+   <button class="ghost" id="export">
+    Exportar CSV
+   </button>
+   <button class="gold" id="closeHist">
+    Cerrar
+   </button>
+  </dialog>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
